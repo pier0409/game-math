@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Math Space Adventure</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+<canvas id="bgCanvas"></canvas>
+
+<!-- ================= MENU ================= -->
+
+<section id="menuScreen" class="screen active">
+
+<div class="logo-container">
+
+<span class="rocket-logo">
+🚀
+</span>
+
+<h1 class="logo-title">
+Math Space Adventure
+</h1>
+
+<p class="logo-subtitle">
+Petualangan Matematika Tata Surya
+</p>
+
+</div>
+
+<div class="name-input-container">
+
+<label class="name-label">
+
+Nama Astronot
+
+</label>
+
+<input
+id="playerNameInput"
+class="name-input"
+placeholder="Masukkan nama">
+
+</div>
+
+<div class="menu-buttons">
+
+<button
+class="btn btn-primary"
+onclick="startGame()">
+
+🚀 Mulai Game
+
+</button>
+
+<button
+class="btn btn-secondary"
+onclick="showScreen('levelScreen')">
+
+🪐 Pilih Level
+
+</button>
+
+<button
+class="btn btn-outline"
+onclick="showScreen('scoreScreen')">
+
+🏆 High Score
+
+</button>
+
+<button
+class="btn btn-danger"
+onclick="confirmReset()">
+
+🗑 Reset Progress
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ================= LEVEL ================= -->
+
+<section
+id="levelScreen"
+class="screen">
+
+<button
+class="back-btn"
+onclick="showScreen('menuScreen')">
+
+←
+
+</button>
+
+<h2 class="screen-title">
+
+Pilih Planet
+
+</h2>
+
+<div
+id="levelPlayerChip"
+class="player-chip">
+
+Astronot
+
+</div>
+
+<div
+id="planetsGrid"
+class="planets-grid">
+
+</div>
+
+</section>
+
+<!-- ================= GAME ================= -->
+
+<section
+id="gameScreen"
+class="screen">
+
+<div class="game-header">
+
+<div class="header-group">
+
+<div class="header-label">
+
+Player
+
+</div>
+
+<div
+id="hdrPlayer"
+class="header-value">
+
+-
+
+</div>
+
+</div>
+
+<div class="header-group">
+
+<div class="header-label">
+
+Planet
+
+</div>
+
+<div
+id="hdrPlanet"
+class="header-value">
+
+-
+
+</div>
+
+</div>
+
+<div
+id="hdrScore"
+class="score-display">
+
+0
+
+</div>
+
+</div>
+
+<div class="progress-container">
+
+<div class="progress-label">
+
+<span id="progCurrent">
+
+1
+
+</span>
+
+<span id="progTotal">
+
+10
+
+</span>
+
+<span id="progPct">
+
+0%
+
+</span>
+
+</div>
+
+<div class="progress-bar">
+
+<div
+id="progressFill"
+class="progress-fill">
+
+</div>
+
+</div>
+
+</div>
+
+<div class="planet-display">
+
+<div
+id="gamePlanetEmoji"
+class="planet-big">
+
+🌑
+
+</div>
+
+<div class="planet-info-text">
+
+<div
+id="gamePlanetName"
+class="planet-name-big">
+
+Merkurius
+
+</div>
+
+<div
+id="gamePlanetTopic"
+class="planet-topic-big">
+
+Penjumlahan
+
+</div>
+
+</div>
+
+</div>
+
+<div
+id="questionCard"
+class="question-card">
+
+<div
+id="questionNumber"
+class="question-number">
+
+Soal
+
+</div>
+
+<div
+id="questionText"
+class="question-text">
+
+...
+
+</div>
+
+</div>
+
+<div
+id="optionsGrid"
+class="options-grid">
+
+</div>
+
+</section>
+
+<!-- ================= FEEDBACK ================= -->
+
+<div
+id="feedbackToast"
+class="feedback-toast">
+
+<div id="feedbackEmoji">
+
+🌟
+
+</div>
+
+<div id="feedbackText">
+
+Benar
+
+</div>
+
+<div id="feedbackScore">
+
++10
+
+</div>
+
+</div>
+
+<!-- ================= HIGH SCORE ================= -->
+
+<section
+id="scoreScreen"
+class="screen">
+
+<button
+class="back-btn"
+onclick="showScreen('menuScreen')">
+
+←
+
+</button>
+
+<h2 class="screen-title">
+
+High Score
+
+</h2>
+
+<div
+id="scoreList"
+class="question-card">
+
+Belum ada skor
+
+</div>
+
+</section>
+
+<!-- ================= LEVEL COMPLETE ================= -->
+
+<div
+<div id="levelCompleteOverlay">
+
+<div class="level-complete-card">
+
+<div
+id="lvlCompleteEmoji"
+class="complete-emoji">
+
+🏆
+
+</div>
+
+<h2
+id="lvlCompleteTitle"
+class="complete-title">
+
+LEVEL SELESAI!
+
+</h2>
+
+<p
+id="lvlCompleteSubtitle"
+class="complete-subtitle">
+
+Bagus!
+
+</p>
+
+<div class="result-grid">
+
+<div class="result-item">
+
+<span class="result-icon">
+
+✅
+
+</span>
+
+<div>
+
+<div class="result-label">
+
+Benar
+
+</div>
+
+<div
+id="lvlCorrect"
+class="result-value">
+
+0/10
+
+</div>
+
+</div>
+
+</div>
+
+<div class="result-item">
+
+<span class="result-icon">
+
+🎁
+
+</span>
+
+<div>
+
+<div class="result-label">
+
+Bonus
+
+</div>
+
+<div
+id="lvlBonus"
+class="result-value">
+
++0
+
+</div>
+
+</div>
+
+</div>
+
+<div class="result-item total-card">
+
+<span class="result-icon">
+
+⭐
+
+</span>
+
+<div>
+
+<div class="result-label">
+
+Total Score
+
+</div>
+
+<div
+id="lvlTotal"
+class="result-value">
+
+0
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<button
+id="nextLevelBtn"
+class="next-btn">
+
+🚀 Next Planet
+
+</button>
+
+</div>
+
+</div>
+
+<!-- ================= CONFETTI ================= -->
+
+<div
+id="confettiContainer">
+
+</div>
+
+<!-- ================= ROCKET ================= -->
+
+<div id="rocketTransition">
+
+🚀
+
+</div>
+
+<script src="storage.js"></script>
+<script src="score.js"></script>
+<script src="level.js"></script>
+<script src="canvas.js"></script>
+<script src="game.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,16 @@
+{
+  "playerName": "",
+  "currentLevel": 1,
+  "planet": "Merkurius",
+  "score": 0,
+  "stars": 0,
+  "levelProgress": {
+    "1": { "completed": false, "stars": 0, "correctCount": 0, "bestScore": 0 },
+    "2": { "completed": false, "stars": 0, "correctCount": 0, "bestScore": 0 },
+    "3": { "completed": false, "stars": 0, "correctCount": 0, "bestScore": 0 },
+    "4": { "completed": false, "stars": 0, "correctCount": 0, "bestScore": 0 },
+    "5": { "completed": false, "stars": 0, "correctCount": 0, "bestScore": 0 }
+  },
+  "totalGamesPlayed": 0,
+  "lastPlayed": ""
+}

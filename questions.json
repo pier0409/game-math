@@ -1,0 +1,109 @@
+{
+  "levels": [
+    {
+      "level": 1,
+      "planet": "Merkurius",
+      "emoji": "🌑",
+      "color": "#b5b5b5",
+      "glowColor": "#aaaaaa",
+      "topic": "Penjumlahan",
+      "description": "Planet terkecil dan tercepat di tata surya!",
+      "questions": [
+        { "question": "4 + 5 = ?",   "options": [9, 7, 6, 8],       "answer": 9  },
+        { "question": "12 + 8 = ?",  "options": [18, 20, 22, 16],   "answer": 20 },
+        { "question": "15 + 6 = ?",  "options": [19, 21, 20, 22],   "answer": 21 },
+        { "question": "7 + 13 = ?",  "options": [18, 21, 20, 17],   "answer": 20 },
+        { "question": "23 + 14 = ?", "options": [35, 37, 38, 36],   "answer": 37 },
+        { "question": "9 + 16 = ?",  "options": [24, 25, 26, 23],   "answer": 25 },
+        { "question": "31 + 19 = ?", "options": [48, 50, 52, 49],   "answer": 50 },
+        { "question": "45 + 23 = ?", "options": [66, 68, 70, 65],   "answer": 68 },
+        { "question": "17 + 28 = ?", "options": [43, 44, 45, 42],   "answer": 45 },
+        { "question": "36 + 47 = ?", "options": [81, 82, 83, 84],   "answer": 83 }
+      ]
+    },
+    {
+      "level": 2,
+      "planet": "Venus",
+      "emoji": "🟠",
+      "color": "#f5deb3",
+      "glowColor": "#c8a060",
+      "topic": "Pengurangan",
+      "description": "Planet paling panas di tata surya!",
+      "questions": [
+        { "question": "15 - 7 = ?",   "options": [6, 7, 8, 9],       "answer": 8  },
+        { "question": "20 - 9 = ?",   "options": [10, 11, 12, 13],   "answer": 11 },
+        { "question": "30 - 14 = ?",  "options": [14, 15, 16, 17],   "answer": 16 },
+        { "question": "45 - 18 = ?",  "options": [25, 26, 27, 28],   "answer": 27 },
+        { "question": "52 - 27 = ?",  "options": [23, 24, 25, 26],   "answer": 25 },
+        { "question": "63 - 38 = ?",  "options": [23, 24, 25, 26],   "answer": 25 },
+        { "question": "71 - 45 = ?",  "options": [24, 25, 26, 27],   "answer": 26 },
+        { "question": "84 - 36 = ?",  "options": [46, 47, 48, 49],   "answer": 48 },
+        { "question": "90 - 53 = ?",  "options": [35, 36, 37, 38],   "answer": 37 },
+        { "question": "100 - 67 = ?", "options": [31, 32, 33, 34],   "answer": 33 }
+      ]
+    },
+    {
+      "level": 3,
+      "planet": "Bumi",
+      "emoji": "🌍",
+      "color": "#4fc3f7",
+      "glowColor": "#0288d1",
+      "topic": "Perkalian",
+      "description": "Rumah kita, satu-satunya planet berpenghuni!",
+      "questions": [
+        { "question": "3 × 4 = ?", "options": [10, 11, 12, 13],   "answer": 12 },
+        { "question": "5 × 6 = ?", "options": [28, 30, 32, 34],   "answer": 30 },
+        { "question": "7 × 8 = ?", "options": [54, 56, 58, 60],   "answer": 56 },
+        { "question": "4 × 9 = ?", "options": [34, 36, 38, 40],   "answer": 36 },
+        { "question": "6 × 7 = ?", "options": [40, 42, 44, 46],   "answer": 42 },
+        { "question": "8 × 3 = ?", "options": [22, 24, 26, 28],   "answer": 24 },
+        { "question": "9 × 5 = ?", "options": [43, 44, 45, 46],   "answer": 45 },
+        { "question": "7 × 7 = ?", "options": [47, 48, 49, 50],   "answer": 49 },
+        { "question": "6 × 8 = ?", "options": [46, 48, 50, 52],   "answer": 48 },
+        { "question": "9 × 9 = ?", "options": [79, 80, 81, 82],   "answer": 81 }
+      ]
+    },
+    {
+      "level": 4,
+      "planet": "Mars",
+      "emoji": "🔴",
+      "color": "#ef5350",
+      "glowColor": "#b71c1c",
+      "topic": "Pembagian",
+      "description": "Planet merah, tetangga Bumi kita!",
+      "questions": [
+        { "question": "20 ÷ 4 = ?", "options": [3, 4, 5, 6],   "answer": 5 },
+        { "question": "36 ÷ 6 = ?", "options": [5, 6, 7, 8],   "answer": 6 },
+        { "question": "48 ÷ 8 = ?", "options": [4, 5, 6, 7],   "answer": 6 },
+        { "question": "63 ÷ 7 = ?", "options": [7, 8, 9, 10],  "answer": 9 },
+        { "question": "72 ÷ 9 = ?", "options": [6, 7, 8, 9],   "answer": 8 },
+        { "question": "45 ÷ 5 = ?", "options": [7, 8, 9, 10],  "answer": 9 },
+        { "question": "56 ÷ 7 = ?", "options": [6, 7, 8, 9],   "answer": 8 },
+        { "question": "81 ÷ 9 = ?", "options": [7, 8, 9, 10],  "answer": 9 },
+        { "question": "64 ÷ 8 = ?", "options": [6, 7, 8, 9],   "answer": 8 },
+        { "question": "42 ÷ 6 = ?", "options": [5, 6, 7, 8],   "answer": 7 }
+      ]
+    },
+    {
+      "level": 5,
+      "planet": "Jupiter",
+      "emoji": "🪐",
+      "color": "#c8a96e",
+      "glowColor": "#7b5e2a",
+      "topic": "Campuran",
+      "description": "Planet terbesar di tata surya!",
+      "questions": [
+        { "question": "12 + 8 - 5 = ?",   "options": [13, 14, 15, 16],  "answer": 15 },
+        { "question": "4 × 5 + 10 = ?",   "options": [28, 30, 32, 34],  "answer": 30 },
+        { "question": "50 ÷ 5 + 8 = ?",   "options": [16, 17, 18, 19],  "answer": 18 },
+        { "question": "9 × 3 - 7 = ?",    "options": [18, 20, 22, 24],  "answer": 20 },
+        { "question": "25 + 15 ÷ 5 = ?",  "options": [26, 27, 28, 29],  "answer": 28 },
+        { "question": "6 × 7 - 12 = ?",   "options": [28, 30, 32, 34],  "answer": 30 },
+        { "question": "80 ÷ 8 + 15 = ?",  "options": [23, 24, 25, 26],  "answer": 25 },
+        { "question": "7 × 6 ÷ 3 = ?",    "options": [12, 13, 14, 15],  "answer": 14 },
+        { "question": "45 - 9 × 3 = ?",   "options": [16, 17, 18, 19],  "answer": 18 },
+        { "question": "100 ÷ 4 + 25 = ?", "options": [48, 49, 50, 51],  "answer": 50 }
+      ]
+    }
+  ]
+}
